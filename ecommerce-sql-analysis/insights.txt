@@ -1,0 +1,87 @@
+====================================================
+  E-COMMERCE SQL PROJECT — INSIGHTS FROM DATA
+  Dataset: Olist Brazilian E-Commerce
+====================================================
+
+----------------------------------------------------
+1. REVENUE
+----------------------------------------------------
+- Total Revenue         : R$ 16,008,872
+- Average Order Value   : R$ 161.00
+- Best Month            : November 2017 — R$ 1,194,882 revenue
+  (likely Black Friday / holiday season spike)
+- Top 10 categories contribute 62.4% of all revenue
+
+----------------------------------------------------
+2. ORDERS
+----------------------------------------------------
+- Total Orders    : 99,441
+- Delivered       : 96,478  (97.0%)
+- Canceled        :    625  (0.63%) — very low cancellation rate
+- Remaining       :  2,338  (invoiced, shipped, processing)
+
+----------------------------------------------------
+3. CUSTOMERS
+----------------------------------------------------
+- Total Unique Customers : 96,096
+- Retention Rate         : 3.12%
+  -> Only 3 in 100 customers placed more than 1 order
+  -> Business is heavily dependent on NEW customers (risky)
+
+Top 5 States by Customer Count:
+  1. SP (Sao Paulo)    — 40,302  (42% of all customers)
+  2. RJ (Rio)          — 12,384
+  3. MG (Minas Gerais) — 11,259
+  4. RS                —  5,277
+  5. PR                —  4,882
+
+Top 3 Customers by Spend:
+  #1 — R$ 13,664
+  #2 — R$  9,553
+  #3 — R$  7,571
+
+Customer Segments:
+  High Value   (> R$1000)      :  1,218 customers   (1.3%)
+  Medium Value (R$500–R$1000)  :  3,271 customers   (3.5%)
+  Low Value    (< R$500)       : 91,604 customers  (95.2%)
+  -> Vast majority are low-spend, one-time buyers
+
+----------------------------------------------------
+4. TOP PRODUCT CATEGORIES (by Revenue)
+----------------------------------------------------
+  1. beleza_saude           (Health & Beauty)   — R$ 1,258,681
+  2. relogios_presentes     (Watches & Gifts)   — R$ 1,205,005
+  3. cama_mesa_banho        (Bed, Bath & Table) — R$ 1,036,988
+  4. esporte_lazer          (Sports & Leisure)  — R$   988,048
+  5. informatica_acessorios (Computers & Acc.)  — R$   911,954
+
+----------------------------------------------------
+5. PAYMENT METHODS
+----------------------------------------------------
+  Credit Card  : 73.9%  (dominant — most preferred)
+  Boleto       : 19.0%  (bank slip — common in Brazil)
+  Voucher      :  5.6%
+  Debit Card   :  1.5%
+
+----------------------------------------------------
+6. LOGISTICS & DELIVERY
+----------------------------------------------------
+- Average Delivery Time : 12.1 days
+- Late Deliveries       : 7,827 orders (8.11% of delivered)
+  -> 1 in 12 orders arrives after the estimated date
+  -> Key customer satisfaction risk area
+
+----------------------------------------------------
+7. KEY BUSINESS TAKEAWAYS
+----------------------------------------------------
+1. Revenue is R$16M but heavily concentrated in SP region (42%)
+2. Retention rate of 3.12% is very low — loyalty is a problem
+3. 95% of customers are low-value, one-time buyers
+4. Health & Beauty and Watches are the top revenue categories
+5. Credit card is the dominant payment method (74%)
+6. 8.1% late delivery rate needs logistics improvement
+7. Cancellation rate (0.63%) is very low — good sign
+
+====================================================
+  END OF INSIGHTS
+====================================================
